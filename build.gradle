@@ -20,7 +20,13 @@ repositories {
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-actuator'
 	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
-	implementation 'dev.langchain4j:langchain4j-google-ai-gemini-spring-boot4-starter:1.14.1-beta24'
+
+	implementation 'dev.langchain4j:langchain4j-spring-boot-starter:1.14.1-beta24'
+	implementation 'dev.langchain4j:langchain4j-google-ai-gemini:1.14.1'
+	implementation 'dev.langchain4j:langchain4j-document-parser-apache-tika:1.14.1-beta24'
+	implementation 'dev.langchain4j:langchain4j-embeddings-all-minilm-l6-v2:1.14.1-beta24'
+	implementation 'dev.langchain4j:langchain4j-pgvector:1.14.1-beta24'
+	implementation 'org.testcontainers:postgresql:1.19.8'
 
 	compileOnly 'org.projectlombok:lombok'
 	annotationProcessor 'org.projectlombok:lombok'
